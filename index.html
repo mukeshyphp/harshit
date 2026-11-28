@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshit Yadav — Student, CS Enthusiast &amp; Medium Pacer</title>
+  <meta
+    name="description"
+    content="Official personal page of Harshit Yadav — Class XII student passionate about Computer Science, school-level medium-pace cricket inspired by Jasprit Bumrah, football, and mobile gaming. Connect, learn, and share knowledge."
+  />
+  <meta property="og:title" content="Harshit Yadav — Learn, Play &amp; Connect" />
+  <meta
+    property="og:description"
+    content="Class XII Student | Computer Science | School-Level Medium Pacer | Football &amp; Mobile Games. Let's share knowledge across studies, sports, and tech."
+  />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="assets/harshit-yadav.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Harshit Yadav Home">
+        <span class="brand-mark">HY</span>
+        <span class="brand-text">Harshit Yadav</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#sports" class="nav-link">Cricket &amp; Sports</a>
+        <a href="#hobbies" class="nav-link">Interests</a>
+        <a href="#knowledge" class="nav-link">Knowledge Hub</a>
+        <a href="#engage" class="nav-link">Engage</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-outline share-trigger" id="navShareBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+          </svg>
+          <span>Share</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about" class="mobile-link">About &amp; Academics</a>
+      <a href="#sports" class="mobile-link">Cricket &amp; Sports</a>
+      <a href="#hobbies" class="mobile-link">Interests &amp; Hobbies</a>
+      <a href="#knowledge" class="mobile-link">Knowledge Hub</a>
+      <a href="#engage" class="mobile-link">Connect &amp; Engage</a>
+      <button type="button" class="btn btn-primary mobile-share-btn share-trigger">
+        Share This Profile
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Learn, Connect &amp; Share Knowledge</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Harshit Yadav</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Class XII Student &bull; Computer Science Enthusiast &bull; School-Level Medium Pacer
+          </p>
+
+          <p class="hero-description">
+            I believe growth happens when we stay curious and share what we know. Currently
+            pursuing <strong>Class XII</strong> with <strong>Computer Science</strong> as my
+            favorite subject, I bring the same discipline from coding logic to the cricket pitch as a
+            <strong>medium pacer</strong> inspired by <strong>Jasprit Bumrah</strong>. Off the
+            pitch, you'll find me playing <strong>football</strong> or diving into
+            <strong>mobile games</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#engage" class="btn btn-primary">
+              <span>Engage With Me</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#knowledge" class="btn btn-secondary">Explore Topics</a>
+            <button type="button" class="btn btn-ghost" id="copyLinkHero">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Link</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-label">Qualification</span>
+              <strong class="metric-value">Class XII</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Fav. Subject</span>
+              <strong class="metric-value">Computer Science</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Cricket Role</span>
+              <strong class="metric-value">Medium Pacer</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Role Model</span>
+              <strong class="metric-value">Jasprit Bumrah</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/harshit-yadav.jpg"
+                alt="Portrait of Harshit Yadav"
+                class="portrait-img"
+                width="420"
+                height="480"
+              />
+            </div>
+
+            <div class="floating-badge badge-top">
+              <span class="badge-code">&lt;CS /&gt;</span>
+              <div>
+                <strong>Computer Science</strong>
+                <small>Favorite Subject</small>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom">
+              <span class="badge-sport">&#127951;</span>
+              <div>
+                <strong>School-Level Pacer</strong>
+                <small>Inspired by J. Bumrah</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Academics Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / Profile &amp; Academics</span>
+          <h2 class="section-title">Curious Mind, Strong Fundamentals</h2>
+          <p class="section-lead">
+            Balancing Class XII academics with a passion for technology, athletics, and peer-to-peer learning.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card bento-wide reveal">
+            <div class="card-icon accent-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Class XII &amp; Computer Science</h3>
+            <p>
+              Currently studying in <strong>Class XII</strong>, my favorite subject is
+              <strong>Computer Science (CS)</strong>. I enjoy understanding how software works,
+              building logical problem-solving skills, and exploring how technology shapes our
+              everyday world.
+            </p>
+            <div class="tag-row">
+              <span class="pill">Class XII Student</span>
+              <span class="pill">Computer Science</span>
+              <span class="pill">Logic &amp; Coding</span>
+              <span class="pill">Peer Study</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon accent-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Why This Page Exists</h3>
+            <p>
+              This website is a simple, shareable space for anyone who wants to follow my journey,
+              exchange study resources, talk cricket or football, and grow together across fields.
+            </p>
+          </article>
+
+          <article class="card bento-full quick-facts-card reveal">
+            <div class="quick-facts-header">
+              <h3>Quick Bio Snapshot</h3>
+              <span class="mono-tag">profile.json</span>
+            </div>
+            <div class="facts-grid">
+              <div class="fact-box">
+                <span class="fact-key">Name</span>
+                <span class="fact-val">Harshit Yadav</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-key">Qualification</span>
+                <span class="fact-val">Studying Class XII</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-key">Favorite Subject</span>
+                <span class="fact-val">Computer Science (CS)</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-key">Cricket Profile</span>
+                <span class="fact-val">School Level &bull; Medium Pacer</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-key">Favorite Player</span>
+                <span class="fact-val">Jasprit Bumrah</span>
+              </div>
+              <div class="fact-box">
+                <span class="fact-key">Hobbies</span>
+                <span class="fact-val">Playing Football &amp; Mobile Games</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cricket & Sports Section -->
+    <section class="section" id="sports">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Sports Arena</span>
+          <h2 class="section-title">Pace, Precision &amp; Team Spirit</h2>
+          <p class="section-lead">
+            Sports teach discipline, focus under pressure, and how to keep improving every single session.
+          </p>
+        </div>
+
+        <div class="sports-grid">
+          <!-- Cricket Feature Card -->
+          <article class="card cricket-card reveal">
+            <div class="sport-card-top">
+              <span class="sport-badge">Cricket &bull; School Level</span>
+              <span class="speed-pill">Medium Pacer</span>
+            </div>
+
+            <h3>Bowling With Rhythm &amp; Purpose</h3>
+            <p>
+              Cricket is one of my biggest passions. Playing at the <strong>school level</strong> as
+              a <strong>medium pacer</strong>, I love the challenge of hitting tight lengths,
+              building pressure dot by dot, and adapting to match situations.
+            </p>
+
+            <div class="idol-spotlight">
+              <div class="idol-avatar" aria-hidden="true">JB</div>
+              <div>
+                <span class="idol-label">Favorite Player &amp; Inspiration</span>
+                <h4>Jasprit Bumrah</h4>
+                <p>
+                  Admired for his pinpoint yorkers, deceptive variations, relentless work ethic,
+                  and fearless calmness in high-pressure overs.
+                </p>
+              </div>
+            </div>
+
+            <div class="focus-list">
+              <div class="focus-item">
+                <span class="focus-dot"></span>
+                <span>Line &amp; length consistency</span>
+              </div>
+              <div class="focus-item">
+                <span class="focus-dot"></span>
+                <span>Seam presentation &amp; variations</span>
+              </div>
+              <div class="focus-item">
+                <span class="focus-dot"></span>
+                <span>Death-over mindset &amp; yorkers</span>
+              </div>
+              <div class="focus-item">
+                <span class="focus-dot"></span>
+                <span>Match fitness &amp; recovery</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Football Card -->
+          <article class="card football-card reveal">
+            <div class="sport-card-top">
+              <span class="sport-badge">Hobby &bull; Outdoor</span>
+              <span class="speed-pill">Team Play</span>
+            </div>
+
+            <h3>Football on the Field</h3>
+            <p>
+              Beyond cricket, <strong>playing football</strong> is one of my favorite hobbies. The
+              non-stop pace of the game builds endurance, quick decision-making, footwork, and
+              strong coordination with teammates.
+            </p>
+
+            <div class="mini-highlights">
+              <div class="mini-stat">
+                <strong>Stamina</strong>
+                <span>High-tempo cardio &amp; match agility</span>
+              </div>
+              <div class="mini-stat">
+                <strong>Teamwork</strong>
+                <span>Communication, passing &amp; trust</span>
+              </div>
+              <div class="mini-stat">
+                <strong>Reflexes</strong>
+                <span>Fast reactions in tight spaces</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies & Interests Section -->
+    <section class="section" id="hobbies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Beyond Class &amp; Pitch</span>
+          <h2 class="section-title">What Keeps Me Energized</h2>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="card hobby-card reveal">
+            <div class="card-icon accent-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"></path>
+              </svg>
+            </div>
+            <h3>Mobile Games</h3>
+            <p>
+              Enjoying mobile games for sharp reflexes, tactical thinking, squad coordination, and
+              unwinding after study sessions and sports practice.
+            </p>
+          </article>
+
+          <article class="card hobby-card reveal">
+            <div class="card-icon accent-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Computer Science</h3>
+            <p>
+              Exploring programming concepts, algorithms, and practical tech skills—always excited
+              to discuss CS topics with classmates and learners.
+            </p>
+          </article>
+
+          <article class="card hobby-card reveal">
+            <div class="card-icon accent-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3>Balanced Routine</h3>
+            <p>
+              Combining Class XII preparation with daily outdoor sports and healthy downtime to
+              stay motivated and consistent.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Knowledge Exchange Hub -->
+    <section class="section" id="knowledge">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Knowledge Hub</span>
+          <h2 class="section-title">Learn &amp; Share Together</h2>
+          <p class="section-lead">
+            Pick any topic below to explore what we can discuss, learn, and collaborate on.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter knowledge topics">
+          <button type="button" class="filter-btn active" data-filter="all">All Topics</button>
+          <button type="button" class="filter-btn" data-filter="study">Study &amp; CS</button>
+          <button type="button" class="filter-btn" data-filter="sports">Cricket &amp; Football</button>
+          <button type="button" class="filter-btn" data-filter="lifestyle">Gaming &amp; Balance</button>
+        </div>
+
+        <div class="topics-grid" id="topicsGrid">
+          <article class="card topic-card reveal" data-category="study">
+            <span class="topic-cat">Computer Science</span>
+            <h3>Class XII CS Notes &amp; Logic</h3>
+            <p>
+              Let's share study strategies, coding logic, problem-solving approaches, and resources
+              for Class XII Computer Science.
+            </p>
+            <button
+              type="button"
+              class="topic-action"
+              data-topic="Study / Computer Science"
+              data-prompt="Hi Harshit! I'd love to discuss Class XII Computer Science and share study notes."
+            >
+              Discuss this topic &rarr;
+            </button>
+          </article>
+
+          <article class="card topic-card reveal" data-category="sports">
+            <span class="topic-cat">Cricket</span>
+            <h3>Medium Pace Bowling &amp; Bumrah Insights</h3>
+            <p>
+              From run-up rhythm and seam position to bowling yorkers like Jasprit Bumrah—let's
+              exchange bowling drills and match tips.
+            </p>
+            <button
+              type="button"
+              class="topic-action"
+              data-topic="Cricket & Bowling"
+              data-prompt="Hey Harshit! Let's talk about medium pace bowling techniques and Jasprit Bumrah."
+            >
+              Discuss this topic &rarr;
+            </button>
+          </article>
+
+          <article class="card topic-card reveal" data-category="sports">
+            <span class="topic-cat">Football</span>
+            <h3>Football Fitness &amp; Match Tactics</h3>
+            <p>
+              Share drills for stamina, quick passing, and staying agile on the football field at
+              school and local games.
+            </p>
+            <button
+              type="button"
+              class="topic-action"
+              data-topic="Football"
+              data-prompt="Hi Harshit! Let's connect over football training, matches, and fitness."
+            >
+              Discuss this topic &rarr;
+            </button>
+          </article>
+
+          <article class="card topic-card reveal" data-category="lifestyle">
+            <span class="topic-cat">Gaming &amp; Routine</span>
+            <h3>Mobile Games &amp; Study-Sport Balance</h3>
+            <p>
+              Looking for squad mates, strategy tips, or ideas on balancing Class XII studies with
+              sports and mobile gaming? Let's chat!
+            </p>
+            <button
+              type="button"
+              class="topic-action"
+              data-topic="Mobile Games"
+              data-prompt="Hey Harshit! Which mobile games are you playing lately, and how do you balance study and sports?"
+            >
+              Discuss this topic &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engage & Share Section -->
+    <section class="section" id="engage">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Connect &amp; Follow</span>
+          <h2 class="section-title">Let's Engage &amp; Grow</h2>
+          <p class="section-lead">
+            Have a study question, a cricket tip, or just want to say hello? Drop a note below or
+            share this page with friends.
+          </p>
+        </div>
+
+        <div class="engage-grid">
+          <!-- Interactive Message / Knowledge Wall Form -->
+          <div class="card engage-form-card reveal">
+            <h3>Start a Conversation</h3>
+            <p class="form-sub">
+              Post a knowledge note to this page's discussion board or copy your formatted message to send directly.
+            </p>
+
+            <form id="engageForm" class="engage-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="visitorName">Your Name</label>
+                  <input
+                    type="text"
+                    id="visitorName"
+                    name="visitorName"
+                    placeholder="e.g. Aarav Sharma"
+                    required
+                    maxlength="60"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="topicSelect">Field / Topic</label>
+                  <select id="topicSelect" name="topicSelect">
+                    <option value="Study / Computer Science">Study / Computer Science</option>
+                    <option value="Cricket & Bowling">Cricket &amp; Bowling</option>
+                    <option value="Football">Football</option>
+                    <option value="Mobile Games">Mobile Games</option>
+                    <option value="General / Follow">General / Follow</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="visitorMessage">Your Message or Knowledge Tip</label>
+                <textarea
+                  id="visitorMessage"
+                  name="visitorMessage"
+                  rows="4"
+                  placeholder="Share a CS tip, cricket advice, or ask a question..."
+                  required
+                  maxlength="400"
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  <span>Post to Wall</span>
+                </button>
+                <button type="button" class="btn btn-secondary" id="copyMessageBtn">
+                  Copy Formatted Message
+                </button>
+              </div>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <!-- Share & Community Wall -->
+          <div class="engage-side">
+            <div class="card share-card reveal">
+              <h3>Share Harshit's Page</h3>
+              <p>
+                Anyone can view this page to learn about Harshit Yadav and connect across study,
+                sports, or gaming.
+              </p>
+              <div class="share-link-box">
+                <input
+                  type="text"
+                  id="shareUrlInput"
+                  readonly
+                  aria-label="Shareable website URL"
+                />
+                <button type="button" class="btn btn-sm btn-primary" id="copyUrlBtn">Copy</button>
+              </div>
+              <button type="button" class="btn btn-outline btn-full share-trigger" id="nativeShareBtn">
+                Share via Device / Apps
+              </button>
+            </div>
+
+            <div class="card wall-card reveal">
+              <div class="wall-header">
+                <h3>Knowledge &amp; Engage Wall</h3>
+                <button type="button" class="clear-wall-btn" id="resetWallBtn" title="Reset sample notes">
+                  Reset
+                </button>
+              </div>
+              <div class="wall-list" id="wallList" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">HY</span>
+        <div>
+          <strong>Harshit Yadav</strong>
+          <p>Class XII &bull; Computer Science &bull; School-Level Medium Pacer</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#sports">Sports</a>
+        <a href="#hobbies">Interests</a>
+        <a href="#knowledge">Knowledge</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
